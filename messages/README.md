@@ -1,0 +1,70 @@
+<p align="center">
+  <a href="http://nestjs.com/" target="blank"><img src="https://nestjs.com/img/logo-small.svg" width="120" alt="Nest Logo" /></a>
+</p>
+
+[circleci-image]: https://img.shields.io/circleci/build/github/nestjs/nest/master?token=abc123def456
+[circleci-url]: https://circleci.com/gh/nestjs/nest
+
+## Description
+
+![AppPurpose](./assets/1.png)
+![Route1](./assets/2.png)
+![Route2](./assets/3.png)
+![Route3](./assets/4.png)
+![Final App Structure](./assets/5.png)
+
+
+## Create modules using NestCLI 
+
+```
+nest generate module messages // messages is your module name
+```
+
+## Create controllers using NestCLI
+
+```
+nest generate controller messages/messages --flat
+```
+
+module(folder)/controller(name) - messages/messages 
+![command structure for controller](./assets/6.png)
+
+## Routing options
+
+### Option 1
+![Routing option 1](./assets/7.png)
+
+### Option 2 (Opted)
+![Routing option 2](./assets/8.png)
+
+## Project setup
+
+```bash
+$ npm install
+```
+
+## Compile and run the project
+
+```bash
+# development
+$ npm run start
+
+# watch mode
+$ npm run start:dev
+
+# production mode
+$ npm run start:prod
+```
+
+## Run tests
+
+```bash
+# unit tests
+$ npm run test
+
+# e2e tests
+$ npm run test:e2e
+
+# test coverage
+$ npm run test:cov
+```
