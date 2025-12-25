@@ -5,6 +5,38 @@
 [circleci-image]: https://img.shields.io/circleci/build/github/nestjs/nest/master?token=abc123def456
 [circleci-url]: https://circleci.com/gh/nestjs/nest
 
+## Project setup
+
+```bash
+$ npm install
+```
+
+## Compile and run the project
+
+```bash
+# development
+$ npm run start
+
+# watch mode
+$ npm run start:dev
+
+# production mode
+$ npm run start:prod
+```
+
+## Run tests
+
+```bash
+# unit tests
+$ npm run test
+
+# e2e tests
+$ npm run test:e2e
+
+# test coverage
+$ npm run test:cov
+```
+
 ## Description
 
 ![AppPurpose](./assets/1.png)
@@ -37,34 +69,26 @@ module(folder)/controller(name) - messages/messages
 ### Option 2 (Opted)
 ![Routing option 2](./assets/8.png)
 
-## Project setup
+## Access HTTP headers by decorators
 
-```bash
-$ npm install
-```
+![HTTP Decorators](./assets/9.png)
 
-## Compile and run the project
+## Pipes
 
-```bash
-# development
-$ npm run start
+### Validation Pipe for all incoming requests 
 
-# watch mode
-$ npm run start:dev
+![Validation pipes](./assets/10.png)
 
-# production mode
-$ npm run start:prod
-```
+### Setting up automatic validations
 
-## Run tests
+![Setting Up Validation pipes](./assets/11.png)
 
-```bash
-# unit tests
-$ npm run test
+#### Note:
 
-# e2e tests
-$ npm run test:e2e
-
-# test coverage
-$ npm run test:cov
-```
+- We usually do step 1 once on the module or in `main.ts`.
+- We repeat steps 2-4.
+- Step involves creating **DTOs (Data Transfer Object)**  
+![DTO INfo](./assets//12.png)
+- Class Validator validates on data by converting the json object into class transformer functional methods for example getters and setters.
+- Class transformer converts json objects into helpful methods which can be customised example getters and setters.
+![class-validator-transformer](./assets/13.png)
