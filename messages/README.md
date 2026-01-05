@@ -2,13 +2,10 @@
   <a href="http://nestjs.com/" target="blank"><img src="https://nestjs.com/img/logo-small.svg" width="120" alt="Nest Logo" /></a>
 </p>
 
-[circleci-image]: https://img.shields.io/circleci/build/github/nestjs/nest/master?token=abc123def456
-[circleci-url]: https://circleci.com/gh/nestjs/nest
-
 ## Project setup
 
 ```bash
-$ npm install
+npm install
 ```
 
 ## Compile and run the project
@@ -45,28 +42,29 @@ $ npm run test:cov
 ![Route3](./assets/4.png)
 ![Final App Structure](./assets/5.png)
 
+## Create modules using NestCLI
 
-## Create modules using NestCLI 
-
-```
+``` cmd
 nest generate module messages // messages is your module name
 ```
 
 ## Create controllers using NestCLI
 
-```
+```cmd
 nest generate controller messages/messages --flat
 ```
 
-module(folder)/controller(name) - messages/messages 
+module(folder)/controller(name) - messages/messages
 ![command structure for controller](./assets/6.png)
 
 ## Routing options
 
 ### Option 1
+
 ![Routing option 1](./assets/7.png)
 
 ### Option 2 (Opted)
+
 ![Routing option 2](./assets/8.png)
 
 ## Access HTTP headers by decorators
@@ -75,7 +73,7 @@ module(folder)/controller(name) - messages/messages
 
 ## Pipes
 
-### Validation Pipe for all incoming requests 
+### Validation Pipe for all incoming requests
 
 ![Validation pipes](./assets/10.png)
 
@@ -83,7 +81,7 @@ module(folder)/controller(name) - messages/messages
 
 ![Setting Up Validation pipes](./assets/11.png)
 
-#### Note:
+#### Note
 
 - We usually do step 1 once on the module or in `main.ts`.
 - We repeat steps 2-4.
@@ -92,3 +90,11 @@ module(folder)/controller(name) - messages/messages
 - Class Validator validates on data by converting the json object into class transformer functional methods for example getters and setters.
 - Class transformer converts json objects into helpful methods which can be customised example getters and setters.
 ![class-validator-transformer](./assets/13.png)
+- How Type Info is preserved in DTOs ?
+![PreserveInfoDTO](./assets//14.png)
+We never directly run typerscript code they are converted to JS. Take a look at the tsconfig file and find these lines
+
+```json
+  "experimentalDecorators": true, // core nest 
+  "emitDecoratorMetadata": true // core nest 
+```
